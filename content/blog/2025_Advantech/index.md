@@ -2,7 +2,7 @@
 title: 2025 Advantech AIoT Innoworks Project Second Prize 수상
 date: "2025-12-18"
 description: "HCI연구실 Vibration4팀이 진동 데이터 기반 설비 정비 시점 예측 시스템으로 2025 Advantech AIoT Innoworks Project에서 Second Prize를 수상했다."
-featuredImage: ./image.png
+featuredImage: ./image.jpg
 ---
 
 #### 진동 데이터와 AIoT를 결합한 설비 예지보전 시스템 개발
